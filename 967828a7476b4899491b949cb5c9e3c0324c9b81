@@ -1,0 +1,19 @@
+docker/.config
+  s_f64b6e28b178a1::t_2c8ecc3017605d 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "72366e82d9c039afee91b7be82d63147b6d16b8a",
+  "prompts": {},
+  "sessions": {
+    "s_f64b6e28b178a1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5ed90748-f1fe-49bf-8cfa-f36a504dc27d",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Petr Benes <petr.benes@gooddata.com>"
+    }
+  }
+}
